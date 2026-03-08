@@ -1,0 +1,304 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    background-image: radial-gradient(gray , black);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-style: italic;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 20px;
+
+
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+nav ul li{
+    display: flex;
+    justify-content: space-between;
+    text-decoration: none;
+    flex-wrap: wrap;
+
+}
+nav ul li a{
+    list-style: none;
+    text-decoration: none;
+    padding: 10px ;
+    margin: 10px;
+    color: azure;
+}
+nav a {
+    text-decoration: none;
+    list-style: none;
+    color: azure;
+
+}
+nav a:hover{
+    color: brown;
+    transition: 1.0s;
+    font-size: 30px;
+    border: 2px solid rgb(2, 73, 128);
+    border-radius: 20px;
+}
+.container{
+    display: flex;
+    justify-content:space-evenly;
+    flex-wrap: wrap;
+    background-image: linear-gradient(pink,aqua);
+    font-size: 20px;
+    padding: 10px ;
+    margin: 10px;
+    border-radius: 20px;
+
+}
+.container:hover{
+    border-radius: 30px;
+    border: 5px solid aqua;
+    transition: 1.2s;
+    cursor:cell;
+    background-image: linear-gradient(rgb(80, 169, 131) , rgb(0, 149, 255));
+}
+.container .home{
+    color: azure;
+    display: flex;
+    justify-content: space-evenly;
+
+    padding: 10px;
+    margin: 30px;
+    
+}
+pre{
+    word-wrap:break-word;
+    white-space:pre-wrap;
+}
+.cve{
+    text-decoration: none;
+    border: 2px solid aqua;
+    border-radius: 10px;
+    background-color: aqua;
+    font-size: 30px;
+}
+.home:hover{
+    color: aquamarine;
+    transition: 1.2s;
+    filter: drop-shadow(0 0 10 aqua);
+    font-size: 21px;
+    border: 2px solid pink;
+    border-radius: 20px;
+    background-image: radial-gradient(pink,aqua);
+
+
+}
+
+.container .img{
+    display: flex;
+    justify-content:flex-end;
+    flex-wrap: wrap;
+
+}
+img{
+    display: flex;
+    flex-wrap: wrap;
+    border: 4px solid pink;
+    border-radius: 30px;
+    width: 300px;
+    height: 500px;
+    gap: 10px;
+    flex-grow: 1;
+    margin: 10px;
+
+}
+img:hover{
+   border: 5px solid rgb(0, 187, 91);
+   border-radius: 60px;
+   filter: drop-shadow(0 0 10 rgba(42, 194, 0, 0.648));
+   width: 400px;
+   height: 500px;
+   transition: 1.2s;
+    
+}
+.about{
+    background-image:radial-gradient(rgb(51, 209, 175), rgb(255, 59, 252));
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    border: 2px solid rgb(109, 245, 165);
+    border-radius: 20px;
+    color: rgba(245, 245, 220, 0.729);
+    font-size: 20px;
+    padding: 10px ;
+    margin: 10px ;
+    
+}
+span{
+    color: crimson;
+    font-size: 50px;
+}
+.about:hover{
+    border: 4px solid rgb(243, 109, 245);
+    border-radius: 50px;
+    color: blanchedalmond;
+    filter: drop-shadow(0 5 10  rgb(243, 109, 245) );
+    transition: 1.5s;
+    font-size: 25px;
+
+}
+.skills{
+    color:azure;
+    background-image: radial-gradient(rgb(154, 154, 154),rgb(4, 179, 68),rgb(183, 181, 181));
+    border: 2px solid rgb(118, 241, 224);
+    border-radius: 20px;
+    font-size: 15px;
+  
+    padding: 10px;
+    margin: 10px;
+    
+}
+.skills ul li{
+    list-style: none;
+    font-size: 25px;
+    display: flex;
+    justify-content:center;
+    letter-spacing: 5px;
+    padding: 10px ;
+    margin: 10px;  
+}
+.skills:hover{
+    color: aquamarine;
+    transition: 1.5s;
+    font-size: 21px;
+    border: 3px solid pink;
+    cursor: pointer;
+    border-radius: 40px;
+    background-image: radial-gradient(rgb(131, 71, 126),rgb(16, 86, 86));
+
+
+}
+.skills ul li i{
+    color: rgba(0, 255, 251, 0.834);
+    font-weight: 400;
+}
+.skills ul li i:hover{
+    color: rgb(217, 48, 48);  
+}
+.head{
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid gray;
+    border-radius: 20px;
+}
+.head:hover{
+    color: brown;
+    transition: 1.5s;
+    background-image: radial-gradient(aqua , rgb(222, 159, 169));
+}
+.project{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 15px; 
+  margin: 10px;
+  padding: 10px;
+}
+.proj1{
+  width:100%;
+}
+
+.proj1 img{
+  width: 100%;
+  height: 200px;
+
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+.cv{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-evenly;
+    padding: 10px;
+    margin: 10px;
+    background-image: radial-gradient(rgb(12, 12, 255), rgb(9, 228, 9));
+    border-radius: 30px;
+}
+.cv pre{
+    display: flex;
+    word-wrap:break-word;
+    white-space:pre-wrap;
+    color: aliceblue;
+    font-size: 30px;
+    padding: 20px;
+    margin: 20px;
+    border: 4px solid rgb(164, 163, 163);
+    border-radius: 30px;
+    letter-spacing: 2px;
+}
+.imge{
+    height: 350px;
+}
+.contant{
+    background-image: linear-gradient(rgb(195, 193, 193), green , rgb(193, 190, 190));
+    padding: 10px;
+    margin: 10px;
+    border: 3px solid gray;
+    border-radius:20px ;
+
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    color: aliceblue;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 10px;
+}
+form input{
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 10px;
+    outline: none;
+}
+
+    input:focus{
+    box-shadow: 0 0 8px aqua;
+    transform: scale(1.05);
+}
+button{
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    color: rgb(98, 97, 98);
+}
+button:hover{
+    box-shadow: 0 0 8px aqua;
+    transform: scale(1.05);
+}
+footer{
+    color: aliceblue;
+    background-image:radial-gradient(rgb(183, 181, 181),black, gray) ;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 30px;
+    text-align: center;
+
+}
